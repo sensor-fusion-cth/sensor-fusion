@@ -1,0 +1,21 @@
+# Conda environment for SSY345 (home assignments and project).
+#
+# Create it once, from the root of the repository (the folder with this file):
+#     conda env create -f environment.yml
+#     conda activate ssy345
+# This also installs the course packages (bayes_filter, orientation) in editable mode, so your changes are
+# used directly. After changes to this file:  conda env update -f environment.yml --prune
+name: ssy345
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy>=2.0
+  - scipy>=1.10
+  - matplotlib>=3.5
+  - pytest>=7.0
+  - jupyterlab
+  - ipykernel
+  - pip
+  - pip:
+      - -e .

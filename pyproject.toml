@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bayes_filter"
+version = "2.0.0"
+description = "Bayesian Filtering Toolbox for SSY345"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.10",
+    "matplotlib>=3.5",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-ra -q"
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.setuptools.packages.find]
+include = ["bayes_filter*", "orientation*"]
+
+[tool.setuptools.package-data]
+bayes_filter = ["datasets/*.npz"]
+orientation = ["datasets/*.npz", "*.phyphox"]

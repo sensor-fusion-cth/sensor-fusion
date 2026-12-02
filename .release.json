@@ -1,0 +1,15 @@
+{
+  "items": [
+    "base"
+  ],
+  "history": [
+    {
+      "date": "2026-12-02",
+      "what": "publish base"
+    },
+    {
+      "date": "2026-12-02",
+      "what": "update"
+    }
+  ]
+}

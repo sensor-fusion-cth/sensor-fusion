@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+build/
+dist/
+
+# Your saved filter runs (project); upload the ones you use with your hand-in
+runs/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
